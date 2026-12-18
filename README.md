@@ -9,6 +9,8 @@ These are working notes from hands-on work, written to be useful to anyone who l
 | Topic | Service | What it covers |
 | --- | --- | --- |
 | [Initialize, Mount and Expand an EVS Disk on Linux](guides/evs-disk-mount-linux/README.md) | EVS, ECS | Partitioning, formatting and mounting a new data disk, handling snapshot-restored disks, persisting mounts across reboots, expanding a disk, and combining disks with LVM. |
+| [Mount SFS Turbo File Storage on Linux and Windows Server](guides/sfs-turbo-mount-linux-windows/README.md) | SFS Turbo, ECS, VPC | How SFS Turbo differs from EVS, mounting a shared file system on Linux and Windows Server, mount options explained, persistence on Linux, why Windows and Linux disagree about file permissions, and what differs across OS versions. |
+
 
 *New entries are added as I build, test and document them.*
 
